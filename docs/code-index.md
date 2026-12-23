@@ -4,11 +4,11 @@
 
 <!-- repomap:auto:start (tools/repomap.py — لا تعدّل يدوياً) -->
 ## Code index (auto)
-> 36 ملفاً · 1548 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
-> الأكبر: repomap.py 146 · ui_audit.py 107 · AssignScreen.kt 103 · Dao.kt 91 · Entities.kt 83 · unpack-zip.yml 79 · CustomerDetailsScreen.kt 68 · build.gradle 65
+> 36 ملفاً · 1556 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
+> الأكبر: repomap.py 151 · ui_audit.py 107 · AssignScreen.kt 103 · Dao.kt 91 · Entities.kt 83 · unpack-zip.yml 79 · CustomerDetailsScreen.kt 68 · build.gradle 65
 
 ### ./
-- CLAUDE.md (53)
+- CLAUDE.md (56)
 - README.md (3)
 - build.gradle (6)
 - settings.gradle (17)
@@ -55,6 +55,6 @@
 ### docs/
 - repo-map.md (24)
 ### tools/
-- repomap.py (146): files, symbols, build, main
+- repomap.py (151): files, symbols, build, main
 - ui_audit.py (107): kt_files, audit, top, render, main
 <!-- repomap:auto:end -->
